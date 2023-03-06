@@ -1,0 +1,38 @@
+baseURL: http://example.org/
+languageCode: en-gb
+title: Catherine Pope
+theme: 'mainroad'
+
+Author:
+  name: "Catherine Pope"
+  bio: "Technical Writer & Trainer"
+  avatar: "images/Catherine-Pope.png"
+
+Params:
+  description: "Catherine Pope's blog about technology and books"
+  copyright: "Catherine Pope"
+  logo:
+    subtitle: "Technical Writer & Trainer"
+  authorbox: true
+  style:
+    vars:
+      highlightColor: "#008080"
+  sidebar:
+    home: false
+    single: "right"
+    widgets: 
+      - search
+      - recent
+      - social
+  widgets:
+    social:
+      twitter: "drcatherinepope"
+      linkedin: "drcatherinepope"
+      gitlab: "catherinepope"
+      github: "catherinepope"
+      email: "me@catherinepope.com"
+    search:
+      url: "https://google.com/search"
+      input:
+        name: "sitesearch"
+        pre: ""
