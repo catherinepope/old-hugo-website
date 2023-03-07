@@ -16,14 +16,18 @@ Params:
   authorbox: true
   style:
     vars:
-      highlightColor: "#008080"
+      highlightColor: "#5cab9f"
   sidebar:
-    home: false
+    home: "right"
     single: "right"
     widgets: 
       - search
       - recent
       - social
+  logo:
+    image: "images/CP-logo.png"
+    title: "Catherine Pope"
+    subtitle: "Technical Writer & Trainer"
   widgets:
     social:
       twitter: "drcatherinepope"
