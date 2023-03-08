@@ -45,7 +45,7 @@ Docker spins up a container from the Jekyll image and creates your site in the c
 
 Type `ls` at the command line, and you should see the elements of your Jekyll site:
 
-![Jekyll file listing](/images/jekyll-ls.png){: .align-center}
+{{< figure src="/images/jekyll-ls.png" alt="Jekyll file listing" align="center">}}
 
 ## Step 3: Test your new site
 
@@ -84,4 +84,4 @@ If you want to learn about Docker in more depth, I recommend [Bret's course](htt
 
 If you prefer to see a demo of this tutorial, here's a video version:
 
-{% include video id="n18i3uTMhd4" provider="youtube" %}
+{{< youtube n18i3uTMhd4 >}}

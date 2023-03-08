@@ -128,7 +128,7 @@ I find it often hangs for a few minutes, so watch a couple of kitten videos on Y
 
 Then you need to know the IP address for your minikube cluster. Again, this is simple. Just type: `minikube ip`
 
-![minikube ip](/images/minikube-ip.png)
+{{< figure src="/images/minikube-ip.png" alt="minikube ip" align="center">}}
 
 To view the web app, you need this minikube ip, along with the port number for your service. Type: `kubectl get svc`
 

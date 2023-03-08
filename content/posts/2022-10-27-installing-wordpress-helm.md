@@ -1,10 +1,10 @@
 ---
-layout: single
 title: Installing WordPress with Helm
 date: 2022-10-27
-category: Kubernetes
-author_profile: true
-share: true
+categories:
+  - "Kubernetes"
+authorbox: true
+toc: true
 ---
 
 One of the many advantages of Helm is that it gives you a one-command installation method for many popular apps. It would take a while to create all the necessary Pods, Services, and ConfigMaps manually.
