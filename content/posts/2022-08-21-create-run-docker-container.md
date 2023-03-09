@@ -2,9 +2,9 @@
 layout: single
 title: Creating and Running a Docker Image of Your Website
 date: 2022-08-21
-category: Docker
-author_profile: true
-share: true
+categories: Docker
+authorbox: true
+toc: true
 ---
 
 ## Introduction

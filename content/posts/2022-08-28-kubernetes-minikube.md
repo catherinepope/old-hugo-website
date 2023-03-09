@@ -1,11 +1,9 @@
 ---
-layout: single
 title: Creating a Kubernetes Deployment with minikube
 date: 2022-08-28
-category: Kubernetes
+categories: Kubernetes
 toc: true
-author_profile: true
-share: true
+authorbox: true
 ---
 
 One of my first tasks as a technical writer was to document a Kubernetes-based release orchestration tool. Not daunting at all. At that time, I could provide a vague description of Kubernetes, but hadn't the foggiest idea what it actually looked like. There aren't many opportunities in life to just *play* with a Kubernetes cluster - at least, not without spending thousands of dollars on AWS.
@@ -104,13 +102,9 @@ kubectl expose deployment my-deploy --port 80 --name my-deploy-np --type NodePor
 
 The `port` is the port exposed on my image. If you're using a different image, the port should be available in the documentation. If you've already pulled the image, you can discover the port with the following command:
 
-{% raw %}
-
 ```sh
 docker inspect --format='{{.Config.ExposedPorts}}' catherinepope/my-web
 ```
-
-{% endraw %}
 
 ![exposed ports](/images/exposed-ports.png)
 

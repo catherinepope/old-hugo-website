@@ -1,12 +1,8 @@
 ---
-layout: single
 title:  "My Favourite Books of 2019"
 date:   2020-01-03 10:19:28 +0100
-category: books
-author_profile: true
-share: true
-redirect_from:
-  - /my-favourite-books-of-2019/
+categories: books
+authorbox: true
 ---
 
 One of my many resolutions for 2019 was to read more books. Although some of the other resolutions were quietly abandoned, I'm pleased to report that I read 120 books. Yes, that's a lot. This is partly because did a great deal of train travel last year, and also because my idea of a holiday is to solidly read books and eat crisps for a week. Some of those books really changed my thinking, or at least clarified it significantly. Here are my top three in the categories of self-improvement (one of my obsessions), business, marketing, and money.

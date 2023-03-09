@@ -1,10 +1,10 @@
 ---
-layout: single
 title: Previewing Jekyll Sites with Docker
 date: 2022-08-14
-category: Docker
-author_profile: true
-share: true
+categories:
+  - Docker
+  - Jekyll
+authorbox: true
 toc: true
 ---
 

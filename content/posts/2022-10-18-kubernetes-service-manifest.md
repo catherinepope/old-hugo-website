@@ -1,10 +1,9 @@
 ---
-layout: single
 title: Creating a Kubernetes Service Manifest
 date: 2022-10-18
 category: Kubernetes
-author_profile: true
-share: true
+authorbox: true
+toc: true
 ---
 
 Last time, we [created a simple manifest](https://www.catherinepope.com/kubernetes/2022/10/18/kubernetes-manifest.html) to launch a Kubernetes deployment. Although we found a Pod lurking in minikube dashboard, we couldn't actually see anything interesting.

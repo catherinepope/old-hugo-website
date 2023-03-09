@@ -2,7 +2,8 @@
 title: Installing WordPress with Helm
 date: 2022-10-27
 categories:
-  - "Kubernetes"
+  - Kubernetes
+  - Helm
 authorbox: true
 toc: true
 ---

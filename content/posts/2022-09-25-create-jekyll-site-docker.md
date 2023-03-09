@@ -2,9 +2,11 @@
 layout: single
 title: Creating a Jekyll Site with Docker
 date: 2022-09-25
-category: Docker
-author_profile: true
-share: true
+categories:
+  - Docker
+  - Jekyll
+authorbox: true
+toc: true
 ---
 
 Although it only takes a minute to create a Jekyll site, you could easily spend a large chunk of your life installing the environment. A query on the [Write the Docs forum](https://www.writethedocs.org/slack/) prompted me to share an easier way.

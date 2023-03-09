@@ -1,13 +1,11 @@
 ---
-layout: single
 title:  "Open Up: The Power of Talking About Money by Alex Holder"
 date:   2019-03-20 10:19:28 +0100
 categories: books
-author_profile: true
-share: true
+authorbox: true
 ---
 
-![Cover of Open Up](/images/open-up.jpg){: .align-right}Who knows how much you earn? One person? Two? Maybe nobody apart from Human Resources. Research shows that nearly 50% of couples have no idea of each other’s salary. As Alex Holder explains in [_Open Up_](https://amzn.to/31J4B3I),[^1] we often believe our salary and assets define us. These are the true indicators of our success, status, and power. Revealing that magic figure gives someone an easy way to judge our worth. And this secrecy extends beyond our salaries. In a survey by the [Money Advice Service](https://www.moneyadviceservice.org.uk/en), 45% of people admitted to lying to their partners about money, especially debt.
+Who knows how much you earn? One person? Two? Maybe nobody apart from Human Resources. Research shows that nearly 50% of couples have no idea of each other’s salary. As Alex Holder explains in [_Open Up_](https://amzn.to/31J4B3I),[^1] we often believe our salary and assets define us. These are the true indicators of our success, status, and power. Revealing that magic figure gives someone an easy way to judge our worth. And this secrecy extends beyond our salaries. In a survey by the [Money Advice Service](https://www.moneyadviceservice.org.uk/en), 45% of people admitted to lying to their partners about money, especially debt.
 
 Alex Holder is refreshingly candid about her own financial situation. While working as an advertising executive and earning a six-figure salary, she never seemed to have any money. Achieving the endorsement of a high income meant she rewarded herself with correspondingly expensive treats. As she observes, our maximum transaction amount – how much we’ll spend without thinking about it – increases. When we’re on a very low income, it might be £5; after a few pay rises or promotions, it could creep up to £100.  We start routinely splurging on fancy dinners or darting everywhere in cabs. As a financial coach, I’ve worked with clients earning anything from £10,000 to £250,000. Although their income varies enormously, they all feel equally anxious about whether they’ve got enough money. Earning more isn’t the answer, it’s how we manage it.
 

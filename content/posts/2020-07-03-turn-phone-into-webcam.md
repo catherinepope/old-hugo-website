@@ -1,17 +1,13 @@
 ---
-layout: single
 title:  "How to Turn Your Phone into a Webcam"
 date:   2020-07-03 10:19:28 +0100
-redirect_from:
-  - /how-to-turn-your-phone-into-a-webcam/
 categories: tutorials
-author_profile: true
-share: true
+authorbox: true
 ---
 
 One of the many challenges we've faced during lockdown is the difficulty of obtaining technical gubbins. At a time when many of us are reliant on video conferencing, it's almost impossible to buy a webcam. Well, apart from the really shoddy models that are suddenly three times the price.
 
-![DroidCam configuration](/images/droidcam-connect.png){: .align-right}
+![DroidCam configuration](/images/droidcam-connect.png)
 
 I looked at buying a digital camera but discovered you then need a fancy dongle to turn it into a webcam. At around £500 for the camera and £200 for the dongle (yes, really), this was becoming a major investment and much more than I wanted to spend. Fortunately, I then stumbled across a solution that cost me less than £5.
 
@@ -19,7 +15,7 @@ I looked at buying a digital camera but discovered you then need a fancy dongle 
 
 Once connected, your phone shows up as a webcam in Zoom, or whatever else you're using for videoing.
 
-![Connecting to DroidCam in Zoom](/images/zoom-settings-2.png){: .align-center}
+![Connecting to DroidCam in Zoom](/images/zoom-settings-2.png)
 
 For me, using my phone as a webcam has two big advantages:
 
@@ -31,7 +27,7 @@ One disadvantage, of course, is that it's tricky to use your phone for anything 
 
 ### Turning Your Phone into a Better Video Camera
 
-![DroidCam client](/images/droidcam-client.png){: .align-right}
+![DroidCam client](/images/droidcam-client.png)
 
 The main obstacle I've experienced with using my phone as a video camera is that it's jolly hard to get good quality footage of yourself. The front camera is usually much lower resolution than the rear camera. But if you use the rear camera, you can't see the screen. It's impossible to know whether it's just your knees in shot or if your hair looks like Boris Johnson's. With DroidCam, you can see a preview on your computer monitor, so it's easier to make adjustments.
 

@@ -1,5 +1,4 @@
 ---
-layout: single
 title: Kit List
 permalink: /kit-list/
 ---

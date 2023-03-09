@@ -1,10 +1,9 @@
 ---
-layout: single
 title: Creating a Simple Kubernetes Manifest
 date: 2022-10-18
 category: Kubernetes
-author_profile: true
-share: true
+authorbox: true
+toc: true
 ---
 
 In my previous post, I showed you how to create a Kubernetes deployment *imperatively* at the command line. Although this is a quick method, it's not a good choice for real-world scenarios. You need code that's properly documented and version controlled. Now we're going to use a *declarative* approach.

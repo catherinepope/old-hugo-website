@@ -1,10 +1,11 @@
 ---
-layout: single
 title: Getting Started with Helm
 date: 2022-10-26
-category: Kubernetes
-author_profile: true
-share: true
+categories:
+  - Kubernetes
+  - Helm
+authorbox: true
+toc: true
 ---
 
 So far in this series, we've created some very simple Kubernetes applications. If you built something more complicated, with dozens of manifests, it would be a faff to share it with other people. Those other people might also struggle to understand and tweak your configuration.
@@ -29,8 +30,6 @@ A Helm Chart is essentially a blueprint for your application. It comprises a col
 
 Here's a simple example of a Helm Chart for a single Pod:
 
-{% raw %}
-
 ``` yaml
 apiVersion: v1
 kind: Pod
@@ -42,7 +41,6 @@ spec:
 	  image: {{ .Values.container.image }}
 	  port: {{ .Values.container.port }}
 ```
-{% endraw %}
 
 The placeholders are replaced with values from a file called `values.yaml`:
 
