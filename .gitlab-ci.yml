@@ -9,6 +9,8 @@ variables:
 
 test hugo:
   stage: test
+  before_script:
+    - apk add curl
   script:
     - hugo
     - sleep 30
