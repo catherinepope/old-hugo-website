@@ -5,7 +5,7 @@ menu:
 permalink: /about/
 ---
 
-Hello. I’m Catherine Pope, a technical writer and trainer.
+Hello :wave: I’m Catherine Pope, a technical writer and trainer.
 
 I enjoy mastering difficult concepts and helping other people understand them.
 
@@ -35,4 +35,4 @@ I'm a certified Member of the [Institute of Scientific and Technical Communicato
 
 ### About this Site
 
-This site is written in Markdown and built with Jekyll, using the Minimal Mistakes theme. Once committed to my GitHub repo, the site is automatically deployed through Netlify and indexed by [Algolia](https://algolia.com).
+This site is written in Markdown and built with Hug, using the [Mainroad theme](https://themes.gohugo.io/themes/mainroad/). Once committed to my repo, the site is automatically built deployed through GitLab pages.

@@ -2,6 +2,7 @@ baseURL: https://catherinepope.com
 languageCode: en-gb
 title: Catherine Pope
 theme: 'mainroad'
+enableEmoji: true
 
 Author:
   name: "Catherine Pope"
