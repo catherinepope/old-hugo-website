@@ -9,9 +9,10 @@ variables:
 
 build-test:
   stage: test
+  image: busybox
   before_script:
     - apk add curl
-    - apk add nginx
+    - apk add hugo
   script:
     - hugo
     - sleep 30
