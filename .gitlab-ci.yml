@@ -26,6 +26,7 @@ pages:
   artifacts:
     paths:
       - public
-  dependencies: build-test
+  dependencies:
+    - build-test
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
