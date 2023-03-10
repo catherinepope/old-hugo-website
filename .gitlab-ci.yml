@@ -1,9 +1,21 @@
+stages:
+  - test
+  - deploy
+
 image: registry.gitlab.com/pages/hugo/hugo_extended:latest
 
 variables:
   GIT_SUBMODULE_STRATEGY: recursive
 
+test hugo:
+  stage: test
+  script:
+    - hugo
+    - sleep 30
+    - curl http://localhost:1313/pages/about/ | grep "Catherine Pope"
+
 pages:
+  stage: deploy
   script:
     - hugo
   artifacts:
