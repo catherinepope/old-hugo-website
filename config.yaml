@@ -50,13 +50,13 @@ menu:
       weight: 100
     - identifier: about
       name: About
-      url: /about
+      url: /pages/about
       weight: 200
     - identifier: books
       name: Books
-      url: /books
+      url: /pages/books
       weight: 300
     - identifier: courses
       name: Courses
-      url: courses
+      url: /pages/courses
       weight: 400
