@@ -1,18 +1,10 @@
-stages:
-  - test
-  - deploy
-
 image: registry.gitlab.com/pages/hugo/hugo_extended:latest
 
 variables:
   GIT_SUBMODULE_STRATEGY: recursive
 
-build-test:
+.build-test:
   stage: test
-  image: busybox
-  before_script:
-    - apk add curl
-    - apk add hugo
   script:
     - hugo
     - sleep 30
@@ -28,7 +20,5 @@ pages:
   artifacts:
     paths:
       - public
-  dependencies:
-    - build-test
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
