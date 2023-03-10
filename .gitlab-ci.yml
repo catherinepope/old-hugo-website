@@ -7,6 +7,9 @@ image: registry.gitlab.com/pages/hugo/hugo_extended:latest
 variables:
   GIT_SUBMODULE_STRATEGY: recursive
 
+# Generates a site preview and checks my name appears on the About page.
+# The ampersand ensures Hugo runs in the background so the CURL command can execute.
+
 build-test:
   stage: test
   before_script:
