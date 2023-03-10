@@ -13,7 +13,7 @@ test hugo:
     - apk add curl
   script:
     - hugo
-    - sleep 30
+    - sleep 50
     - curl http://localhost:1313/pages/about/ | grep "Catherine Pope"
 
 pages:
