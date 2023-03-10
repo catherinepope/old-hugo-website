@@ -1,7 +1,6 @@
 ---
 title: Courses
 menu: 
-  - main
   - footer
 authorbox: false
 permalink: /courses/
