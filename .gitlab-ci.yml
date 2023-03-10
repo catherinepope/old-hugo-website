@@ -14,7 +14,7 @@ test hugo:
   script:
     - hugo
     - sleep 50
-    - curl http://localhost:1313/pages/about/ | grep "Catherine Pope"
+    - curl http://127.0.0.1:1313/pages/about/ | grep "Catherine Pope"
 
 pages:
   stage: deploy
