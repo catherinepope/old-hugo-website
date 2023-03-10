@@ -7,14 +7,17 @@ image: registry.gitlab.com/pages/hugo/hugo_extended:latest
 variables:
   GIT_SUBMODULE_STRATEGY: recursive
 
-test hugo:
+build-test:
   stage: test
   before_script:
     - apk add curl
   script:
     - hugo
-    - sleep 50
+    - sleep 30
     - curl http://127.0.0.1:1313/pages/about/ | grep "Catherine Pope"
+  artifacts:
+    paths:
+      - public
 
 pages:
   stage: deploy
@@ -23,5 +26,6 @@ pages:
   artifacts:
     paths:
       - public
+  dependencies: build-test
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
