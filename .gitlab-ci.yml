@@ -12,7 +12,7 @@ build-test:
   before_script:
     - apk add curl
   script:
-    - hugo serve
+    - hugo serve &
     - sleep 30
     - curl http://localhost:1313/pages/about/ | grep "Catherine Pope"
 
