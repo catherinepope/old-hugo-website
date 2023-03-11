@@ -17,7 +17,7 @@ build-test:
   script:
     - hugo serve &
     - sleep 30
-    - curl http://localhost:1313/pages/about/ | grep "employment"
+    - curl http://localhost:1313/about/ | grep "employment"
 
 pages:
   stage: deploy
