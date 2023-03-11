@@ -15,3 +15,20 @@ main:
     name: Courses
     url: /courses
     weight: 400
+footer:
+  - identifier: home
+    name: Home
+    url: /
+    weight: 100
+  - identifier: about
+    name: About
+    url: /about
+    weight: 200
+  - identifier: books
+    name: Books
+    url: /books
+    weight: 300
+  - identifier: courses
+    name: Courses
+    url: /courses
+    weight: 400
