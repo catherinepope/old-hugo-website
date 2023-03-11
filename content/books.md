@@ -1,8 +1,6 @@
 ---
 title: Books
 authorbox: false
-menu: 
-  - footer
 permalink: /books/
 ---
 

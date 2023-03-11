@@ -3,3 +3,4 @@ languageCode: en-gb
 title: Catherine Pope
 theme: "mainroad"
 enableEmoji: true
+enableGitInfo: true
