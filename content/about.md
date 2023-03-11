@@ -1,7 +1,5 @@
 ---
 title: About
-menu: 
-  - footer
 permalink: /about/
 ---
 
