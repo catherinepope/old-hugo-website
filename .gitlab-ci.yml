@@ -21,6 +21,9 @@ build-test:
 
 pages:
   stage: deploy
+  environment:
+    name: production
+    url: https://catherinepope.com
   script:
     - hugo
   artifacts:
