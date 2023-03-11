@@ -1,34 +1,33 @@
-Params:
-  description: "Catherine Pope's blog about technology and books"
-  copyright: "Catherine Pope"
-  logo:
-    subtitle: "Technical Writer & Trainer"
-  authorbox: true
-  style:
-    vars:
-      highlightColor: "#5cab9f"
-  sidebar:
-    home: "right"
-    single: "right"
-    list: "right"
-    widgets: 
-      - search
-      - categories
-      - recent
-      - social
-  logo:
-    image: "images/CP-logo.png"
-    title: "Catherine Pope"
-    subtitle: "Technical Writer & Trainer"
-  widgets:
-    social:
-      twitter: "drcatherinepope"
-      linkedin: "drcatherinepope"
-      gitlab: "catherinepope"
-      github: "catherinepope"
-      email: "me@catherinepope.com"
-    search:
-      url: "https://google.com/search"
-      input:
-        name: "sitesearch"
-        pre: ""
+description: "Catherine Pope's blog about technology and books"
+copyright: "Catherine Pope"
+logo:
+  subtitle: "Technical Writer & Trainer"
+authorbox: true
+style:
+  vars:
+    highlightColor: "#5cab9f"
+sidebar:
+  home: "right"
+  single: "right"
+  list: "right"
+  widgets: 
+    - search
+    - categories
+    - recent
+    - social
+logo:
+  image: "images/CP-logo.png"
+  title: "Catherine Pope"
+  subtitle: "Technical Writer & Trainer"
+widgets:
+  social:
+    twitter: "drcatherinepope"
+    linkedin: "drcatherinepope"
+    gitlab: "catherinepope"
+    github: "catherinepope"
+    email: "me@catherinepope.com"
+  search:
+    url: "https://google.com/search"
+    input:
+      name: "sitesearch"
+      pre: ""
