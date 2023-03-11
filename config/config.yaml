@@ -1,0 +1,10 @@
+baseURL: https://catherinepope.com
+languageCode: en-gb
+title: Catherine Pope
+theme: "mainroad"
+enableEmoji: true
+
+Author:
+  name: "Catherine Pope"
+  bio: "Technical Writer & Trainer"
+  avatar: "images/Catherine-Pope.png"

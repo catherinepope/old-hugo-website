@@ -1,14 +1,3 @@
-baseURL: https://catherinepope.com
-languageCode: en-gb
-title: Catherine Pope
-theme: 'mainroad'
-enableEmoji: true
-
-Author:
-  name: "Catherine Pope"
-  bio: "Technical Writer & Trainer"
-  avatar: "images/Catherine-Pope.png"
-
 Params:
   description: "Catherine Pope's blog about technology and books"
   copyright: "Catherine Pope"
@@ -43,21 +32,3 @@ Params:
       input:
         name: "sitesearch"
         pre: ""
-menu:
-  main:
-    - identifier: home
-      name: Home
-      url: /
-      weight: 100
-    - identifier: about
-      name: About
-      url: /about
-      weight: 200
-    - identifier: books
-      name: Books
-      url: /books
-      weight: 300
-    - identifier: courses
-      name: Courses
-      url: /courses
-      weight: 400
