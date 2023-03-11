@@ -7,7 +7,7 @@ image: registry.gitlab.com/pages/hugo/hugo_extended:latest
 variables:
   GIT_SUBMODULE_STRATEGY: recursive
 
-# Generates a site preview and checks my name appears on the About page.
+# Generates a site preview and checks the word 'employment' appears on the About page.
 # The ampersand ensures Hugo runs in the background so the CURL command can execute.
 
 build-test:
@@ -17,7 +17,7 @@ build-test:
   script:
     - hugo serve &
     - sleep 30
-    - curl http://localhost:1313/pages/about/ | grep "Catherine Pope"
+    - curl http://localhost:1313/pages/about/ | grep "employment"
 
 pages:
   stage: deploy
