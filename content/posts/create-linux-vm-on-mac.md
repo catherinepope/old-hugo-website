@@ -64,7 +64,7 @@ You can either browse to find what you want, or search at the top of the page. N
 
 The first part of the name is the company who maintains the box. You could be taking a risk if you download a box from an unknown person or organization. It's also important to consider how recently the box was updated. 
 
-There a hundreds of Linux distributions and versions available. 
+There are hundreds of Linux distributions and versions available. 
 
 I'm choosing `bento/ubuntu-20.04`, as it's a company I recognize and the box has been updated recently. 
 
