@@ -149,3 +149,7 @@ Inevitably, there are snags. I couldn't get VirtualBox to work on my M2 Mac, alt
 If you don't have an elderly Mac, look out for a future tutorial on using Terraform (another HashiCorp product) to quickly spin up and tear down a virtual machine on Amazon Web Services.
 
 In the meantime, there's lots more you can do with both VirtualBox and Vagrant. Take a look at the [Vagrant Catalog](https://app.vagrantup.com/boxes/search) and [documentation](https://developer.hashicorp.com/vagrant/docs) for other ideas.
+
+You can also watch a video of this tutorial:
+
+{{< youtube KAd7FafXfJQ >}}
