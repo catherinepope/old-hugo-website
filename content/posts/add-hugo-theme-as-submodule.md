@@ -78,3 +78,7 @@ Save the file and run `hugo serve`. You should see your new theme :tada:
 ## Conclusion
 
 It's certainly easy to add submodules, but only if you know exactly the right commands. I hope it worked for you, and in a fraction of the time it took me :tired_face:
+
+You can also watch a video of this tutorial:
+
+{{< youtube PLaI3ZJUVTU >}}
