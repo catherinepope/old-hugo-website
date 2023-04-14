@@ -7,7 +7,7 @@
 	<title>{{ block "title" . }}{{ if not .IsHome }}{{ .Title }} - {{ end }}{{ .Site.Title }}{{ end }}</title>
 	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
         <!-- Fathom - beautiful, simple website analytics -->
-                <script src="https://cdn.usefathom.com/script.js" data-site="FODRYQHT" defer></script>
+        <script src="https://cdn.usefathom.com/script.js" data-site="FODRYQHT" defer></script>
         <!-- / Fathom -->
 	<meta name="description" content="{{ if .IsHome }}{{ .Site.Params.description }}{{ else }}{{ .Params.Description }}{{ end }}">
 	{{- if .Site.Params.opengraph }}
