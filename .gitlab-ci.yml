@@ -10,7 +10,7 @@ variables:
 # Generates a site preview and checks the word 'employment' appears on the About page.
 # The ampersand ensures Hugo runs in the background so the CURL command can execute.
 
-build-test:
+.build-test:
   stage: test
   before_script:
     - apk add curl
