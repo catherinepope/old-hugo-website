@@ -33,4 +33,4 @@ I'm a certified Member of the [Institute of Scientific and Technical Communicato
 
 ### About this Site
 
-This site is written in Markdown and built with Hug, using the [Mainroad theme](https://themes.gohugo.io/themes/mainroad/). Once committed to my repo, the site is automatically built deployed through GitLab pages.
+This site is written in Markdown and built with Hugo, using the [Mainroad theme](https://themes.gohugo.io/themes/mainroad/). Once committed to my repo, the site is automatically built deployed through GitLab pages.
