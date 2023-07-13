@@ -1,7 +1,7 @@
 description: "Catherine Pope's blog about technology and books"
 copyright: "Catherine Pope"
 logo:
-  subtitle: "Technical Writer & Trainer"
+  subtitle: "Writer, Academic Coach & Trainer"
 authorbox: true
 style:
   vars:
@@ -15,10 +15,6 @@ sidebar:
     - categories
     - recent
     - social
-logo:
-  image: "images/CP-logo.png"
-  title: "Catherine Pope"
-  subtitle: "Technical Writer & Trainer"
 widgets:
   social:
     twitter: "drcatherinepope"
